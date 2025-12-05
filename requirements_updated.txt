@@ -1,0 +1,24 @@
+# Updated requirements for Speckle2Void with TensorFlow 1.x
+# This is compatible with modern Python environments
+
+# Core dependencies
+numpy<1.24
+scipy
+matplotlib
+jupyter
+
+# TensorFlow 1.x (CPU version)
+tensorflow==1.15.5
+
+# Keras
+keras==2.3.1
+
+# Image processing
+tifffile
+scikit-image
+pillow
+h5py
+
+# Other utilities
+tqdm
+termcolor
